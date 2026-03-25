@@ -1,0 +1,6 @@
+@MesadaPoc.Api_HostAddress = http://localhost:5210
+
+GET {{MesadaPoc.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
